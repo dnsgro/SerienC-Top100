@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "stand": "2026-12-25T09:03:06.431Z",
+  "stand": "2026-12-26T08:40:50.162Z",
   "sprache": "de-DE",
   "land": "DE",
   "repo": "dnsgro/SerienC-Top100",
@@ -77,9 +77,9 @@
       "imdbId": "tt0903747",
       "tvdbId": 81189,
       "imdb": 9.5,
-      "imdbStimmen": 2718696,
+      "imdbStimmen": 2718767,
       "rt": 96,
-      "wertungStand": "2026-12-25T08:59:44.130Z",
+      "wertungStand": "2026-12-26T08:38:35.868Z",
       "hinweise": []
     },
     {
@@ -160,9 +160,9 @@
       "imdbId": "tt0306414",
       "tvdbId": 79126,
       "imdb": 9.3,
-      "imdbStimmen": 446395,
+      "imdbStimmen": 446456,
       "rt": 94,
-      "wertungStand": "2026-12-25T08:59:45.529Z",
+      "wertungStand": "2026-12-26T08:38:37.198Z",
       "hinweise": []
     },
     {
@@ -257,9 +257,9 @@
       "imdbId": "tt0804503",
       "tvdbId": 80337,
       "imdb": 8.7,
-      "imdbStimmen": 297799,
+      "imdbStimmen": 297802,
       "rt": 94,
-      "wertungStand": "2026-12-25T08:59:46.964Z",
+      "wertungStand": "2026-12-26T08:38:38.518Z",
       "hinweise": []
     },
     {
@@ -290,6 +290,13 @@
             "Amazon Channel"
           ],
           "direkt": true
+        },
+        {
+          "id": 29,
+          "dienst": "skygo",
+          "name": "Sky Go",
+          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "art": "Abo"
         },
         {
           "id": 1899,
@@ -351,9 +358,9 @@
       "imdbId": "tt7660850",
       "tvdbId": 338186,
       "imdb": 8.8,
-      "imdbStimmen": 375807,
+      "imdbStimmen": 375895,
       "rt": 95,
-      "wertungStand": "2026-12-25T08:59:48.429Z",
+      "wertungStand": "2026-12-26T08:38:39.827Z",
       "hinweise": []
     },
     {
@@ -395,9 +402,9 @@
       "imdbId": "tt5687612",
       "tvdbId": 314614,
       "imdb": 8.7,
-      "imdbStimmen": 258274,
+      "imdbStimmen": 258312,
       "rt": 100,
-      "wertungStand": "2026-12-25T08:59:49.882Z",
+      "wertungStand": "2026-12-26T08:38:41.156Z",
       "hinweise": []
     },
     {
@@ -478,9 +485,9 @@
       "imdbId": "tt0944947",
       "tvdbId": 121361,
       "imdb": 9.2,
-      "imdbStimmen": 2694821,
+      "imdbStimmen": 2695358,
       "rt": 89,
-      "wertungStand": "2026-12-25T08:59:51.300Z",
+      "wertungStand": "2026-12-26T08:38:42.507Z",
       "hinweise": []
     },
     {
@@ -561,9 +568,9 @@
       "imdbId": "tt1759761",
       "tvdbId": 237831,
       "imdb": 8.4,
-      "imdbStimmen": 73814,
+      "imdbStimmen": 73824,
       "rt": 93,
-      "wertungStand": "2026-12-25T08:59:52.720Z",
+      "wertungStand": "2026-12-26T08:38:43.839Z",
       "hinweise": []
     },
     {
@@ -640,9 +647,9 @@
       "imdbId": "tt0496424",
       "tvdbId": 79488,
       "imdb": 8.3,
-      "imdbStimmen": 141343,
+      "imdbStimmen": 141362,
       "rt": 78,
-      "wertungStand": "2026-12-25T08:59:54.120Z",
+      "wertungStand": "2026-12-26T08:38:45.155Z",
       "hinweise": []
     },
     {
@@ -673,6 +680,13 @@
             "Amazon Channel"
           ],
           "direkt": true
+        },
+        {
+          "id": 29,
+          "dienst": "skygo",
+          "name": "Sky Go",
+          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "art": "Abo"
         },
         {
           "id": 1899,
@@ -734,9 +748,9 @@
       "imdbId": "tt0264235",
       "tvdbId": 76203,
       "imdb": 8.8,
-      "imdbStimmen": 170701,
+      "imdbStimmen": 170730,
       "rt": 92,
-      "wertungStand": "2026-12-25T08:59:55.530Z",
+      "wertungStand": "2026-12-26T08:38:46.468Z",
       "hinweise": []
     },
     {
@@ -813,9 +827,9 @@
       "imdbId": "tt4288182",
       "tvdbId": 313999,
       "imdb": 8.6,
-      "imdbStimmen": 101247,
+      "imdbStimmen": 101264,
       "rt": 98,
-      "wertungStand": "2026-12-25T08:59:56.972Z",
+      "wertungStand": "2026-12-26T08:38:47.785Z",
       "hinweise": []
     },
     {
@@ -910,9 +924,9 @@
       "imdbId": "tt0386676",
       "tvdbId": 73244,
       "imdb": 9,
-      "imdbStimmen": 863330,
+      "imdbStimmen": 863453,
       "rt": 81,
-      "wertungStand": "2026-12-25T08:59:58.435Z",
+      "wertungStand": "2026-12-26T08:38:49.119Z",
       "hinweise": []
     },
     {
@@ -953,9 +967,9 @@
       "imdbId": "tt0367279",
       "tvdbId": 72173,
       "imdb": 8.6,
-      "imdbStimmen": 348952,
+      "imdbStimmen": 348988,
       "rt": 75,
-      "wertungStand": "2026-12-25T08:59:59.857Z",
+      "wertungStand": "2026-12-26T08:38:50.448Z",
       "hinweise": []
     },
     {
@@ -1036,9 +1050,9 @@
       "imdbId": "tt1723816",
       "tvdbId": 220411,
       "imdb": 7.4,
-      "imdbStimmen": 85119,
+      "imdbStimmen": 85123,
       "rt": 89,
-      "wertungStand": "2026-12-25T09:00:03.957Z",
+      "wertungStand": "2026-12-26T08:38:51.805Z",
       "hinweise": []
     },
     {
@@ -1093,9 +1107,9 @@
       "imdbId": "tt0758745",
       "tvdbId": 79337,
       "imdb": 8.7,
-      "imdbStimmen": 81564,
+      "imdbStimmen": 81581,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:00:08.798Z",
+      "wertungStand": "2026-12-26T08:38:53.128Z",
       "hinweise": []
     },
     {
@@ -1183,9 +1197,9 @@
       "imdbId": "tt0248654",
       "tvdbId": 75450,
       "imdb": 8.7,
-      "imdbStimmen": 172682,
+      "imdbStimmen": 172713,
       "rt": 81,
-      "wertungStand": "2026-12-25T09:00:13.400Z",
+      "wertungStand": "2026-12-26T08:38:54.443Z",
       "hinweise": []
     },
     {
@@ -1238,9 +1252,9 @@
       "imdbId": "tt0290978",
       "tvdbId": 78107,
       "imdb": 8.5,
-      "imdbStimmen": 135019,
+      "imdbStimmen": 135040,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:00:17.323Z",
+      "wertungStand": "2026-12-26T08:38:55.776Z",
       "hinweise": []
     },
     {
@@ -1317,9 +1331,9 @@
       "imdbId": "tt2149175",
       "tvdbId": 261690,
       "imdb": 8.4,
-      "imdbStimmen": 128964,
+      "imdbStimmen": 129011,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:00:20.750Z",
+      "wertungStand": "2026-12-26T08:38:57.110Z",
       "hinweise": []
     },
     {
@@ -1400,9 +1414,9 @@
       "imdbId": "tt11204260",
       "tvdbId": 371798,
       "imdb": 8,
-      "imdbStimmen": 29118,
+      "imdbStimmen": 29123,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:00:24.526Z",
+      "wertungStand": "2026-12-26T08:38:58.420Z",
       "hinweise": []
     },
     {
@@ -1440,6 +1454,13 @@
             "Amazon Channel"
           ],
           "direkt": true
+        },
+        {
+          "id": 29,
+          "dienst": "skygo",
+          "name": "Sky Go",
+          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "art": "Abo"
         }
       ],
       "kaufen": [
@@ -1483,9 +1504,9 @@
       "imdbId": "tt7366338",
       "tvdbId": 360893,
       "imdb": 9.3,
-      "imdbStimmen": 1082274,
+      "imdbStimmen": 1082436,
       "rt": 95,
-      "wertungStand": "2026-12-25T09:00:28.426Z",
+      "wertungStand": "2026-12-26T08:38:59.730Z",
       "hinweise": []
     },
     {
@@ -1519,9 +1540,9 @@
       "imdbId": "tt4786824",
       "tvdbId": 305574,
       "imdb": 8.6,
-      "imdbStimmen": 287663,
+      "imdbStimmen": 287720,
       "rt": 81,
-      "wertungStand": "2026-12-25T09:00:32.224Z",
+      "wertungStand": "2026-12-26T08:39:01.046Z",
       "hinweise": []
     },
     {
@@ -1613,9 +1634,9 @@
       "imdbId": "tt13406094",
       "tvdbId": 390430,
       "imdb": 8,
-      "imdbStimmen": 340690,
+      "imdbStimmen": 340738,
       "rt": 90,
-      "wertungStand": "2026-12-25T09:00:36.392Z",
+      "wertungStand": "2026-12-26T08:39:02.374Z",
       "hinweise": []
     },
     {
@@ -1678,9 +1699,9 @@
       "imdbId": "tt0411008",
       "tvdbId": 73739,
       "imdb": 8.3,
-      "imdbStimmen": 688255,
+      "imdbStimmen": 688329,
       "rt": 86,
-      "wertungStand": "2026-12-25T09:00:39.979Z",
+      "wertungStand": "2026-12-26T08:39:03.692Z",
       "hinweise": []
     },
     {
@@ -1747,9 +1768,9 @@
       "imdbId": "tt0434672",
       "tvdbId": 75383,
       "imdb": 7.9,
-      "imdbStimmen": 11669,
+      "imdbStimmen": 11672,
       "rt": 82,
-      "wertungStand": "2026-12-25T09:00:43.660Z",
+      "wertungStand": "2026-12-26T08:39:05.017Z",
       "hinweise": []
     },
     {
@@ -1796,9 +1817,9 @@
       "imdbId": "tt0348914",
       "tvdbId": 72023,
       "imdb": 8.6,
-      "imdbStimmen": 131561,
+      "imdbStimmen": 131575,
       "rt": 92,
-      "wertungStand": "2026-12-25T09:00:47.692Z",
+      "wertungStand": "2026-12-26T08:39:06.328Z",
       "hinweise": []
     },
     {
@@ -1836,9 +1857,9 @@
       "imdbId": "tt2699128",
       "tvdbId": 269689,
       "imdb": 8.3,
-      "imdbStimmen": 137032,
+      "imdbStimmen": 137054,
       "rt": 91,
-      "wertungStand": "2026-12-25T09:00:51.288Z",
+      "wertungStand": "2026-12-26T08:39:07.658Z",
       "hinweise": []
     },
     {
@@ -1872,9 +1893,9 @@
       "imdbId": "tt2085059",
       "tvdbId": 253463,
       "imdb": 8.7,
-      "imdbStimmen": 757268,
+      "imdbStimmen": 757364,
       "rt": 83,
-      "wertungStand": "2026-12-25T09:00:54.399Z",
+      "wertungStand": "2026-12-26T08:39:08.968Z",
       "hinweise": []
     },
     {
@@ -1944,9 +1965,9 @@
       "imdbId": "tt3032476",
       "tvdbId": 273181,
       "imdb": 9,
-      "imdbStimmen": 884088,
+      "imdbStimmen": 884389,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:00:57.569Z",
+      "wertungStand": "2026-12-26T08:39:10.303Z",
       "hinweise": []
     },
     {
@@ -2034,9 +2055,9 @@
       "imdbId": "tt0185906",
       "tvdbId": 74205,
       "imdb": 9.4,
-      "imdbStimmen": 616566,
+      "imdbStimmen": 616665,
       "rt": 94,
-      "wertungStand": "2026-12-25T09:01:00.965Z",
+      "wertungStand": "2026-12-26T08:39:11.662Z",
       "hinweise": []
     },
     {
@@ -2087,7 +2108,7 @@
       "imdb": 8.3,
       "imdbStimmen": 30343,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:04.661Z",
+      "wertungStand": "2026-12-26T08:39:12.971Z",
       "hinweise": []
     },
     {
@@ -2125,9 +2146,9 @@
       "imdbId": "tt11280740",
       "tvdbId": 371980,
       "imdb": 8.6,
-      "imdbStimmen": 419724,
+      "imdbStimmen": 419748,
       "rt": 95,
-      "wertungStand": "2026-12-25T09:01:07.154Z",
+      "wertungStand": "2026-12-26T08:39:14.291Z",
       "hinweise": []
     },
     {
@@ -2153,9 +2174,9 @@
       "imdbId": "tt0239195",
       "tvdbId": 76733,
       "imdb": 7.6,
-      "imdbStimmen": 30738,
+      "imdbStimmen": 30741,
       "rt": null,
-      "wertungStand": "2026-12-25T09:01:09.894Z",
+      "wertungStand": "2026-12-26T08:39:15.640Z",
       "hinweise": []
     },
     {
@@ -2189,9 +2210,9 @@
       "imdbId": "tt9253284",
       "tvdbId": 393189,
       "imdb": 8.6,
-      "imdbStimmen": 292964,
+      "imdbStimmen": 293031,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:01:12.434Z",
+      "wertungStand": "2026-12-26T08:39:17.038Z",
       "hinweise": []
     },
     {
@@ -2272,9 +2293,9 @@
       "imdbId": "tt1509004",
       "tvdbId": 197101,
       "imdb": 7.5,
-      "imdbStimmen": 11799,
+      "imdbStimmen": 11801,
       "rt": 87,
-      "wertungStand": "2026-12-25T09:01:14.872Z",
+      "wertungStand": "2026-12-26T08:39:18.368Z",
       "hinweise": []
     },
     {
@@ -2337,9 +2358,9 @@
       "imdbId": "tt3526078",
       "tvdbId": 287247,
       "imdb": 8.5,
-      "imdbStimmen": 179820,
+      "imdbStimmen": 179851,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:01:17.192Z",
+      "wertungStand": "2026-12-26T08:39:19.677Z",
       "hinweise": []
     },
     {
@@ -2431,9 +2452,9 @@
       "imdbId": "tt2356777",
       "tvdbId": 270633,
       "imdb": 8.8,
-      "imdbStimmen": 782382,
+      "imdbStimmen": 782401,
       "rt": null,
-      "wertungStand": "2026-12-25T09:01:19.441Z",
+      "wertungStand": "2026-12-26T08:39:21.069Z",
       "hinweise": []
     },
     {
@@ -2471,9 +2492,9 @@
       "imdbId": "tt31938062",
       "tvdbId": 448176,
       "imdb": 8.9,
-      "imdbStimmen": 183395,
+      "imdbStimmen": 183513,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:01:21.645Z",
+      "wertungStand": "2026-12-26T08:39:22.379Z",
       "hinweise": []
     },
     {
@@ -2548,9 +2569,9 @@
       "imdbId": "tt0407362",
       "tvdbId": 73545,
       "imdb": 8.7,
-      "imdbStimmen": 189907,
+      "imdbStimmen": 189920,
       "rt": null,
-      "wertungStand": "2026-12-25T09:01:23.734Z",
+      "wertungStand": "2026-12-26T08:39:23.687Z",
       "hinweise": []
     },
     {
@@ -2634,9 +2655,9 @@
       "imdbId": "tt1796960",
       "tvdbId": 247897,
       "imdb": 8.3,
-      "imdbStimmen": 391391,
+      "imdbStimmen": 391425,
       "rt": 85,
-      "wertungStand": "2026-12-25T09:01:25.709Z",
+      "wertungStand": "2026-12-26T08:39:25.028Z",
       "hinweise": []
     },
     {
@@ -2717,9 +2738,9 @@
       "imdbId": "tt7049682",
       "tvdbId": 360733,
       "imdb": 8.1,
-      "imdbStimmen": 150015,
+      "imdbStimmen": 150031,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:01:27.431Z",
+      "wertungStand": "2026-12-26T08:39:26.341Z",
       "hinweise": []
     },
     {
@@ -2753,9 +2774,9 @@
       "imdbId": "tt31806037",
       "tvdbId": 452467,
       "imdb": 8.1,
-      "imdbStimmen": 324089,
+      "imdbStimmen": 324193,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:29.401Z",
+      "wertungStand": "2026-12-26T08:39:27.655Z",
       "hinweise": []
     },
     {
@@ -2781,9 +2802,9 @@
       "imdbId": "tt1492966",
       "tvdbId": 155201,
       "imdb": 8.5,
-      "imdbStimmen": 86023,
+      "imdbStimmen": 86030,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:01:31.152Z",
+      "wertungStand": "2026-12-26T08:39:28.959Z",
       "hinweise": []
     },
     {
@@ -2861,9 +2882,9 @@
       "imdbId": "tt11815682",
       "tvdbId": 401582,
       "imdb": 8.3,
-      "imdbStimmen": 72644,
+      "imdbStimmen": 72647,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:01:32.814Z",
+      "wertungStand": "2026-12-26T08:39:30.282Z",
       "hinweise": []
     },
     {
@@ -2919,9 +2940,9 @@
       "imdbId": "tt2442560",
       "tvdbId": 270915,
       "imdb": 8.7,
-      "imdbStimmen": 802776,
+      "imdbStimmen": 802879,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:01:34.618Z",
+      "wertungStand": "2026-12-26T08:39:31.594Z",
       "hinweise": []
     },
     {
@@ -2955,9 +2976,9 @@
       "imdbId": "tt3398228",
       "tvdbId": 282254,
       "imdb": 8.8,
-      "imdbStimmen": 242806,
+      "imdbStimmen": 242867,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:01:36.515Z",
+      "wertungStand": "2026-12-26T08:39:32.898Z",
       "hinweise": []
     },
     {
@@ -3017,9 +3038,9 @@
       "imdbId": "tt3428912",
       "tvdbId": 280537,
       "imdb": 8.5,
-      "imdbStimmen": 76132,
+      "imdbStimmen": 76136,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:01:38.180Z",
+      "wertungStand": "2026-12-26T08:39:34.239Z",
       "hinweise": []
     },
     {
@@ -3062,7 +3083,7 @@
       "imdb": 8.4,
       "imdbStimmen": 39422,
       "rt": 99,
-      "wertungStand": "2026-12-25T09:01:39.895Z",
+      "wertungStand": "2026-12-26T08:39:35.565Z",
       "hinweise": []
     },
     {
@@ -3127,9 +3148,9 @@
       "imdbId": "tt0098936",
       "tvdbId": 70533,
       "imdb": 8.7,
-      "imdbStimmen": 254339,
+      "imdbStimmen": 254359,
       "rt": 77,
-      "wertungStand": "2026-12-25T09:01:41.847Z",
+      "wertungStand": "2026-12-26T08:39:37.049Z",
       "hinweise": []
     },
     {
@@ -3199,9 +3220,9 @@
       "imdbId": "tt1856010",
       "tvdbId": 262980,
       "imdb": 8.6,
-      "imdbStimmen": 566421,
+      "imdbStimmen": 566452,
       "rt": 77,
-      "wertungStand": "2026-12-25T09:01:43.539Z",
+      "wertungStand": "2026-12-26T08:39:38.395Z",
       "hinweise": []
     },
     {
@@ -3261,9 +3282,9 @@
       "imdbId": "tt9059760",
       "tvdbId": 371806,
       "imdb": 8.4,
-      "imdbStimmen": 121566,
+      "imdbStimmen": 121589,
       "rt": 91,
-      "wertungStand": "2026-12-25T09:01:45.068Z",
+      "wertungStand": "2026-12-26T08:39:39.709Z",
       "hinweise": []
     },
     {
@@ -3332,9 +3353,9 @@
       "imdbId": "tt1266020",
       "tvdbId": 84912,
       "imdb": 8.6,
-      "imdbStimmen": 322517,
+      "imdbStimmen": 322549,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:01:46.577Z",
+      "wertungStand": "2026-12-26T08:39:41.033Z",
       "hinweise": []
     },
     {
@@ -3403,9 +3424,9 @@
       "imdbId": "tt4955642",
       "tvdbId": 311711,
       "imdb": 8.2,
-      "imdbStimmen": 228430,
+      "imdbStimmen": 228476,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:48.005Z",
+      "wertungStand": "2026-12-26T08:39:42.382Z",
       "hinweise": []
     },
     {
@@ -3496,9 +3517,9 @@
       "imdbId": "tt1606375",
       "tvdbId": 193131,
       "imdb": 8.7,
-      "imdbStimmen": 251402,
+      "imdbStimmen": 251422,
       "rt": 92,
-      "wertungStand": "2026-12-25T09:01:49.742Z",
+      "wertungStand": "2026-12-26T08:39:43.702Z",
       "hinweise": []
     },
     {
@@ -3532,9 +3553,9 @@
       "imdbId": "tt4574334",
       "tvdbId": 305288,
       "imdb": 8.6,
-      "imdbStimmen": 1764190,
+      "imdbStimmen": 1764649,
       "rt": 90,
-      "wertungStand": "2026-12-25T09:01:51.231Z",
+      "wertungStand": "2026-12-26T08:39:45.006Z",
       "hinweise": []
     },
     {
@@ -3575,7 +3596,7 @@
       "imdb": 8.7,
       "imdbStimmen": 20476,
       "rt": null,
-      "wertungStand": "2026-12-25T09:01:52.686Z",
+      "wertungStand": "2026-12-26T08:39:46.369Z",
       "hinweise": []
     },
     {
@@ -3658,7 +3679,7 @@
       "imdb": 8.1,
       "imdbStimmen": 25386,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:54.166Z",
+      "wertungStand": "2026-12-26T08:39:47.680Z",
       "hinweise": []
     },
     {
@@ -3692,9 +3713,9 @@
       "imdbId": "tt2297757",
       "tvdbId": 267002,
       "imdb": 8.9,
-      "imdbStimmen": 53692,
+      "imdbStimmen": 53711,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:55.677Z",
+      "wertungStand": "2026-12-26T08:39:49.030Z",
       "hinweise": []
     },
     {
@@ -3706,9 +3727,9 @@
       "staffel": null,
       "titelDe": null,
       "poster": "/26fMaTPRczCrTUOQ5svA1Db7l4h.jpg",
-      "beschreibung": "There is no such thing as an ordinary interaction in this offbeat sketch comedy series that features a deep roster of guest stars.",
-      "kurz": "There is no such thing as an ordinary interaction in this offbeat sketch comedy series that features a deep roster of guest stars.",
-      "beschreibungSprache": "en",
+      "beschreibung": "Zwischenmenschliche Interaktionen sind kein Kinderspiel. Das wissen auch die diversen Gaststars dieser unkonventionellen Sketch-Comedyshow.",
+      "kurz": "Zwischenmenschliche Interaktionen sind kein Kinderspiel. Das wissen auch die diversen Gaststars dieser unkonventionellen Sketch-Comedyshow.",
+      "beschreibungSprache": "de",
       "staffeln": 3,
       "folgen": 18,
       "status": "beendet",
@@ -3728,9 +3749,9 @@
       "imdbId": "tt10050772",
       "tvdbId": 362753,
       "imdb": 8.1,
-      "imdbStimmen": 27885,
+      "imdbStimmen": 27888,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:01:57.163Z",
+      "wertungStand": "2026-12-26T08:39:50.348Z",
       "hinweise": []
     },
     {
@@ -3764,9 +3785,9 @@
       "imdbId": "tt0353049",
       "tvdbId": 71862,
       "imdb": 8.8,
-      "imdbStimmen": 80139,
+      "imdbStimmen": 80143,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:01:58.587Z",
+      "wertungStand": "2026-12-26T08:39:51.682Z",
       "hinweise": []
     },
     {
@@ -3792,9 +3813,9 @@
       "imdbId": "tt8324422",
       "tvdbId": 348127,
       "imdb": 8.1,
-      "imdbStimmen": 17102,
+      "imdbStimmen": 17104,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:02:00.057Z",
+      "wertungStand": "2026-12-26T08:39:53.020Z",
       "hinweise": []
     },
     {
@@ -3820,9 +3841,9 @@
       "imdbId": "tt0387764",
       "tvdbId": 71656,
       "imdb": 8.7,
-      "imdbStimmen": 75458,
+      "imdbStimmen": 75463,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:02:01.518Z",
+      "wertungStand": "2026-12-26T08:39:54.348Z",
       "hinweise": []
     },
     {
@@ -3867,9 +3888,9 @@
       "imdbId": "tt1353056",
       "tvdbId": 85002,
       "imdb": 8.5,
-      "imdbStimmen": 26155,
+      "imdbStimmen": 26157,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:03.057Z",
+      "wertungStand": "2026-12-26T08:39:55.669Z",
       "hinweise": []
     },
     {
@@ -3907,9 +3928,9 @@
       "imdbId": "tt5875444",
       "tvdbId": 372264,
       "imdb": 8.4,
-      "imdbStimmen": 176122,
+      "imdbStimmen": 176233,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:02:04.744Z",
+      "wertungStand": "2026-12-26T08:39:56.986Z",
       "hinweise": []
     },
     {
@@ -3964,7 +3985,7 @@
       "imdb": 8.7,
       "imdbStimmen": 30030,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:06.359Z",
+      "wertungStand": "2026-12-26T08:39:58.302Z",
       "hinweise": []
     },
     {
@@ -3998,9 +4019,9 @@
       "imdbId": "tt2845786",
       "tvdbId": 264108,
       "imdb": 8.9,
-      "imdbStimmen": 8287,
+      "imdbStimmen": 8291,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:07.942Z",
+      "wertungStand": "2026-12-26T08:39:59.638Z",
       "hinweise": []
     },
     {
@@ -4081,9 +4102,9 @@
       "imdbId": "tt10155688",
       "tvdbId": 370112,
       "imdb": 8.4,
-      "imdbStimmen": 231961,
+      "imdbStimmen": 232011,
       "rt": 95,
-      "wertungStand": "2026-12-25T09:02:09.554Z",
+      "wertungStand": "2026-12-26T08:40:00.973Z",
       "hinweise": []
     },
     {
@@ -4100,8 +4121,8 @@
       "beschreibungSprache": "de",
       "staffeln": 2,
       "folgen": 12,
-      "status": "beendet",
-      "statusTmdb": "Ended",
+      "status": "laufend",
+      "statusTmdb": "Returning Series",
       "naechsteFolge": null,
       "abo": [
         {
@@ -4132,9 +4153,9 @@
       "imdbId": "tt10802170",
       "tvdbId": 405593,
       "imdb": 8.5,
-      "imdbStimmen": 42381,
+      "imdbStimmen": 42443,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:02:11.063Z",
+      "wertungStand": "2026-12-26T08:40:02.335Z",
       "hinweise": []
     },
     {
@@ -4208,9 +4229,9 @@
       "imdbId": "tt5834204",
       "tvdbId": 321239,
       "imdb": 8.3,
-      "imdbStimmen": 308499,
+      "imdbStimmen": 308555,
       "rt": 83,
-      "wertungStand": "2026-12-25T09:02:12.569Z",
+      "wertungStand": "2026-12-26T08:40:03.660Z",
       "hinweise": []
     },
     {
@@ -4244,9 +4265,9 @@
       "imdbId": "tt5071412",
       "tvdbId": 329089,
       "imdb": 8.4,
-      "imdbStimmen": 404523,
+      "imdbStimmen": 404530,
       "rt": 82,
-      "wertungStand": "2026-12-25T09:02:14.011Z",
+      "wertungStand": "2026-12-26T08:40:04.978Z",
       "hinweise": []
     },
     {
@@ -4272,9 +4293,9 @@
       "imdbId": "tt0475900",
       "tvdbId": 79668,
       "imdb": 8.6,
-      "imdbStimmen": 9021,
+      "imdbStimmen": 9023,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:15.517Z",
+      "wertungStand": "2026-12-26T08:40:06.344Z",
       "hinweise": []
     },
     {
@@ -4334,9 +4355,9 @@
       "imdbId": "tt0286486",
       "tvdbId": 78261,
       "imdb": 8.7,
-      "imdbStimmen": 99726,
+      "imdbStimmen": 99744,
       "rt": 90,
-      "wertungStand": "2026-12-25T09:02:17.048Z",
+      "wertungStand": "2026-12-26T08:40:07.658Z",
       "hinweise": []
     },
     {
@@ -4370,9 +4391,9 @@
       "imdbId": "tt14403178",
       "tvdbId": 399838,
       "imdb": 8,
-      "imdbStimmen": 183667,
+      "imdbStimmen": 183704,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:02:18.654Z",
+      "wertungStand": "2026-12-26T08:40:09.072Z",
       "hinweise": []
     },
     {
@@ -4406,9 +4427,9 @@
       "imdbId": "tt10919420",
       "tvdbId": 383275,
       "imdb": 7.9,
-      "imdbStimmen": 786889,
+      "imdbStimmen": 787007,
       "rt": 85,
-      "wertungStand": "2026-12-25T09:02:20.130Z",
+      "wertungStand": "2026-12-26T08:40:10.384Z",
       "hinweise": []
     },
     {
@@ -4493,9 +4514,9 @@
       "imdbId": "tt5348176",
       "tvdbId": 333072,
       "imdb": 8.3,
-      "imdbStimmen": 148134,
+      "imdbStimmen": 148183,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:02:21.652Z",
+      "wertungStand": "2026-12-26T08:40:11.697Z",
       "hinweise": []
     },
     {
@@ -4529,9 +4550,9 @@
       "imdbId": "tt14452776",
       "tvdbId": 403294,
       "imdb": 8.5,
-      "imdbStimmen": 332115,
+      "imdbStimmen": 332171,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:02:23.253Z",
+      "wertungStand": "2026-12-26T08:40:13.006Z",
       "hinweise": []
     },
     {
@@ -4569,9 +4590,9 @@
       "imdbId": "tt10986410",
       "tvdbId": 383203,
       "imdb": 8.7,
-      "imdbStimmen": 483890,
+      "imdbStimmen": 484046,
       "rt": 90,
-      "wertungStand": "2026-12-25T09:02:24.898Z",
+      "wertungStand": "2026-12-26T08:40:14.311Z",
       "hinweise": []
     },
     {
@@ -4602,6 +4623,13 @@
             "Amazon Channel"
           ],
           "direkt": true
+        },
+        {
+          "id": 29,
+          "dienst": "skygo",
+          "name": "Sky Go",
+          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "art": "Abo"
         },
         {
           "id": 1899,
@@ -4649,9 +4677,9 @@
       "imdbId": "tt12759100",
       "tvdbId": 385730,
       "imdb": 8.3,
-      "imdbStimmen": 19852,
+      "imdbStimmen": 19855,
       "rt": 100,
-      "wertungStand": "2026-12-25T09:02:26.711Z",
+      "wertungStand": "2026-12-26T08:40:15.630Z",
       "hinweise": []
     },
     {
@@ -4728,9 +4756,9 @@
       "imdbId": "tt1442437",
       "tvdbId": 95011,
       "imdb": 8.5,
-      "imdbStimmen": 553184,
+      "imdbStimmen": 553281,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:28.376Z",
+      "wertungStand": "2026-12-26T08:40:16.977Z",
       "hinweise": []
     },
     {
@@ -4786,9 +4814,9 @@
       "imdbId": "tt0472954",
       "tvdbId": 75805,
       "imdb": 8.8,
-      "imdbStimmen": 288350,
+      "imdbStimmen": 288355,
       "rt": 94,
-      "wertungStand": "2026-12-25T09:02:29.927Z",
+      "wertungStand": "2026-12-26T08:40:18.283Z",
       "hinweise": []
     },
     {
@@ -4849,9 +4877,9 @@
       "imdbId": "tt1442462",
       "tvdbId": 95451,
       "imdb": 8.3,
-      "imdbStimmen": 90887,
+      "imdbStimmen": 90902,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:02:31.490Z",
+      "wertungStand": "2026-12-26T08:40:19.616Z",
       "hinweise": []
     },
     {
@@ -4889,9 +4917,9 @@
       "imdbId": "tt10801534",
       "tvdbId": 388071,
       "imdb": 8.7,
-      "imdbStimmen": 17975,
+      "imdbStimmen": 17979,
       "rt": 100,
-      "wertungStand": "2026-12-25T09:02:32.998Z",
+      "wertungStand": "2026-12-26T08:40:20.943Z",
       "hinweise": []
     },
     {
@@ -4925,9 +4953,9 @@
       "imdbId": "tt10048342",
       "tvdbId": 387115,
       "imdb": 8.5,
-      "imdbStimmen": 687957,
+      "imdbStimmen": 687986,
       "rt": 96,
-      "wertungStand": "2026-12-25T09:02:34.471Z",
+      "wertungStand": "2026-12-26T08:40:22.265Z",
       "hinweise": []
     },
     {
@@ -4984,7 +5012,7 @@
       "imdb": 7.9,
       "imdbStimmen": 20532,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:02:36.025Z",
+      "wertungStand": "2026-12-26T08:40:23.583Z",
       "hinweise": []
     },
     {
@@ -5077,9 +5105,9 @@
       "imdbId": "tt1489428",
       "tvdbId": 134241,
       "imdb": 8.6,
-      "imdbStimmen": 134047,
+      "imdbStimmen": 134058,
       "rt": 97,
-      "wertungStand": "2026-12-25T09:02:37.586Z",
+      "wertungStand": "2026-12-26T08:40:24.907Z",
       "hinweise": []
     },
     {
@@ -5132,9 +5160,9 @@
       "imdbId": "tt0795176",
       "tvdbId": 79257,
       "imdb": 9.4,
-      "imdbStimmen": 238363,
+      "imdbStimmen": 238371,
       "rt": null,
-      "wertungStand": "2026-12-25T09:02:39.117Z",
+      "wertungStand": "2026-12-26T08:40:26.220Z",
       "hinweise": []
     },
     {
@@ -5162,7 +5190,7 @@
       "imdb": null,
       "imdbStimmen": null,
       "rt": 87,
-      "wertungStand": "2026-12-25T09:02:40.728Z",
+      "wertungStand": "2026-12-26T08:40:27.540Z",
       "hinweise": []
     },
     {
@@ -5196,9 +5224,9 @@
       "imdbId": "tt2788316",
       "tvdbId": 392573,
       "imdb": 8.6,
-      "imdbStimmen": 257118,
+      "imdbStimmen": 257125,
       "rt": 99,
-      "wertungStand": "2026-12-25T09:02:42.462Z",
+      "wertungStand": "2026-12-26T08:40:28.846Z",
       "hinweise": []
     },
     {
@@ -5232,9 +5260,9 @@
       "imdbId": "tt13623580",
       "tvdbId": 371884,
       "imdb": 8.3,
-      "imdbStimmen": 29128,
+      "imdbStimmen": 29141,
       "rt": 99,
-      "wertungStand": "2026-12-25T09:02:43.962Z",
+      "wertungStand": "2026-12-26T08:40:30.159Z",
       "hinweise": []
     },
     {
@@ -5295,9 +5323,9 @@
       "imdbId": "tt0773262",
       "tvdbId": 79349,
       "imdb": 8.6,
-      "imdbStimmen": 970131,
+      "imdbStimmen": 970320,
       "rt": 71,
-      "wertungStand": "2026-12-25T09:02:45.481Z",
+      "wertungStand": "2026-12-26T08:40:31.474Z",
       "hinweise": []
     },
     {
@@ -5331,9 +5359,9 @@
       "imdbId": "tt13649112",
       "tvdbId": 417223,
       "imdb": 7.7,
-      "imdbStimmen": 199647,
+      "imdbStimmen": 199665,
       "rt": 99,
-      "wertungStand": "2026-12-25T09:02:47.037Z",
+      "wertungStand": "2026-12-26T08:40:32.787Z",
       "hinweise": []
     },
     {
@@ -5414,9 +5442,9 @@
       "imdbId": "tt0866442",
       "tvdbId": 82467,
       "imdb": 8.2,
-      "imdbStimmen": 71986,
+      "imdbStimmen": 72005,
       "rt": 91,
-      "wertungStand": "2026-12-25T09:02:48.533Z",
+      "wertungStand": "2026-12-26T08:40:34.124Z",
       "hinweise": []
     },
     {
@@ -5444,7 +5472,7 @@
       "imdb": 8.2,
       "imdbStimmen": 26592,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:02:50.040Z",
+      "wertungStand": "2026-12-26T08:40:35.473Z",
       "hinweise": []
     },
     {
@@ -5532,9 +5560,9 @@
       "imdbId": "tt2401256",
       "tvdbId": 310516,
       "imdb": 8.4,
-      "imdbStimmen": 204883,
+      "imdbStimmen": 204890,
       "rt": 94,
-      "wertungStand": "2026-12-25T09:02:51.634Z",
+      "wertungStand": "2026-12-26T08:40:36.778Z",
       "hinweise": []
     },
     {
@@ -5609,9 +5637,9 @@
       "imdbId": "tt10574236",
       "tvdbId": 366529,
       "imdb": 7.5,
-      "imdbStimmen": 45781,
+      "imdbStimmen": 45791,
       "rt": 98,
-      "wertungStand": "2026-12-25T09:02:53.210Z",
+      "wertungStand": "2026-12-26T08:40:38.248Z",
       "hinweise": []
     },
     {
@@ -5645,9 +5673,9 @@
       "imdbId": "tt17491088",
       "tvdbId": 415239,
       "imdb": 8.1,
-      "imdbStimmen": 112035,
+      "imdbStimmen": 112112,
       "rt": 93,
-      "wertungStand": "2026-12-25T09:02:54.826Z",
+      "wertungStand": "2026-12-26T08:40:39.561Z",
       "hinweise": []
     },
     {
@@ -5724,9 +5752,9 @@
       "imdbId": "tt0412142",
       "tvdbId": 73255,
       "imdb": 8.7,
-      "imdbStimmen": 605719,
+      "imdbStimmen": 605795,
       "rt": 89,
-      "wertungStand": "2026-12-25T09:02:56.273Z",
+      "wertungStand": "2026-12-26T08:40:40.884Z",
       "hinweise": []
     },
     {
@@ -5767,9 +5795,9 @@
       "imdbId": "tt2543312",
       "tvdbId": 271910,
       "imdb": 8.4,
-      "imdbStimmen": 39339,
+      "imdbStimmen": 39341,
       "rt": 90,
-      "wertungStand": "2026-12-25T09:02:57.739Z",
+      "wertungStand": "2026-12-26T08:40:42.197Z",
       "hinweise": []
     },
     {
@@ -5864,10 +5892,10 @@
       "streamingLink": "https://www.themoviedb.org/tv/18347-community/watch?locale=DE",
       "imdbId": "tt1439629",
       "tvdbId": 94571,
-      "imdb": 8.5,
-      "imdbStimmen": 317282,
+      "imdb": 8.4,
+      "imdbStimmen": 317311,
       "rt": 88,
-      "wertungStand": "2026-12-25T09:02:59.198Z",
+      "wertungStand": "2026-12-26T08:40:43.523Z",
       "hinweise": []
     },
     {
@@ -5901,9 +5929,9 @@
       "imdbId": "tt4635282",
       "tvdbId": 321060,
       "imdb": 7.8,
-      "imdbStimmen": 130326,
+      "imdbStimmen": 130336,
       "rt": 84,
-      "wertungStand": "2026-12-25T09:03:00.671Z",
+      "wertungStand": "2026-12-26T08:40:44.839Z",
       "hinweise": []
     },
     {
@@ -6023,9 +6051,9 @@
       "imdbId": "tt0238784",
       "tvdbId": 76568,
       "imdb": 8.2,
-      "imdbStimmen": 180883,
+      "imdbStimmen": 180910,
       "rt": null,
-      "wertungStand": "2026-12-25T09:03:02.125Z",
+      "wertungStand": "2026-12-26T08:40:46.201Z",
       "hinweise": []
     },
     {
@@ -6111,7 +6139,7 @@
       "imdb": 7.7,
       "imdbStimmen": 85774,
       "rt": 94,
-      "wertungStand": "2026-12-25T09:03:03.550Z",
+      "wertungStand": "2026-12-26T08:40:47.528Z",
       "hinweise": []
     }
   ],
@@ -6216,9 +6244,9 @@
       "imdbId": "tt4236770",
       "tvdbId": 341164,
       "imdb": 8.6,
-      "imdbStimmen": 327900,
+      "imdbStimmen": 327996,
       "rt": 83,
-      "wertungStand": "2026-12-25T09:03:04.972Z",
+      "wertungStand": "2026-12-26T08:40:48.839Z",
       "hinweise": [],
       "tvmaze": 27848,
       "hinzugefuegt": "2026-10-26"
@@ -6380,9 +6408,9 @@
       "imdbId": "tt1124373",
       "tvdbId": 82696,
       "imdb": 8.5,
-      "imdbStimmen": 363662,
+      "imdbStimmen": 363737,
       "rt": 87,
-      "wertungStand": "2026-12-25T09:03:06.430Z",
+      "wertungStand": "2026-12-26T08:40:50.162Z",
       "hinweise": [],
       "tvmaze": 76,
       "hinzugefuegt": "2026-10-23"
