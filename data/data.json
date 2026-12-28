@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "stand": "2026-12-27T08:51:32.033Z",
+  "stand": "2026-12-28T09:51:27.415Z",
   "sprache": "de-DE",
   "land": "DE",
   "repo": "dnsgro/SerienC-Top100",
@@ -32,7 +32,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -41,35 +41,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -77,9 +77,9 @@
       "imdbId": "tt0903747",
       "tvdbId": 81189,
       "imdb": 9.5,
-      "imdbStimmen": 2719811,
+      "imdbStimmen": 2720418,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:49:06.014Z",
+      "wertungStand": "2026-12-28T09:48:00.890Z",
       "hinweise": []
     },
     {
@@ -104,7 +104,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -117,42 +117,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -160,9 +160,9 @@
       "imdbId": "tt0306414",
       "tvdbId": 79126,
       "imdb": 9.3,
-      "imdbStimmen": 446555,
+      "imdbStimmen": 446620,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:49:07.521Z",
+      "wertungStand": "2026-12-28T09:48:02.337Z",
       "hinweise": []
     },
     {
@@ -187,21 +187,21 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 2358,
           "dienst": "lionsgateplus",
           "name": "Lionsgate+",
-          "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png",
+          "logo": "/hSrJzi0npZvTlE1u4b9Xg0tYoV.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -214,42 +214,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -257,9 +257,9 @@
       "imdbId": "tt0804503",
       "tvdbId": 80337,
       "imdb": 8.7,
-      "imdbStimmen": 297869,
+      "imdbStimmen": 297919,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:49:09.012Z",
+      "wertungStand": "2026-12-28T09:48:03.778Z",
       "hinweise": []
     },
     {
@@ -284,7 +284,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -295,14 +295,14 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -315,42 +315,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -358,9 +358,9 @@
       "imdbId": "tt7660850",
       "tvdbId": 338186,
       "imdb": 8.8,
-      "imdbStimmen": 376022,
+      "imdbStimmen": 376136,
       "rt": 95,
-      "wertungStand": "2026-12-27T08:49:10.442Z",
+      "wertungStand": "2026-12-28T09:48:05.200Z",
       "hinweise": []
     },
     {
@@ -385,7 +385,7 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo oder kostenlos"
         }
       ],
@@ -394,7 +394,7 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         }
       ],
@@ -402,9 +402,9 @@
       "imdbId": "tt5687612",
       "tvdbId": 314614,
       "imdb": 8.7,
-      "imdbStimmen": 258389,
+      "imdbStimmen": 258423,
       "rt": 100,
-      "wertungStand": "2026-12-27T08:49:11.868Z",
+      "wertungStand": "2026-12-28T09:48:06.630Z",
       "hinweise": []
     },
     {
@@ -429,7 +429,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -442,42 +442,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -485,9 +485,9 @@
       "imdbId": "tt0944947",
       "tvdbId": 121361,
       "imdb": 9.2,
-      "imdbStimmen": 2695660,
+      "imdbStimmen": 2696187,
       "rt": 89,
-      "wertungStand": "2026-12-27T08:49:13.324Z",
+      "wertungStand": "2026-12-28T09:48:08.044Z",
       "hinweise": []
     },
     {
@@ -512,7 +512,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -525,42 +525,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -568,9 +568,9 @@
       "imdbId": "tt1759761",
       "tvdbId": 237831,
       "imdb": 8.4,
-      "imdbStimmen": 73833,
+      "imdbStimmen": 73849,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:49:14.787Z",
+      "wertungStand": "2026-12-28T09:48:09.487Z",
       "hinweise": []
     },
     {
@@ -595,7 +595,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -604,42 +604,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -647,9 +647,9 @@
       "imdbId": "tt0496424",
       "tvdbId": 79488,
       "imdb": 8.3,
-      "imdbStimmen": 141379,
+      "imdbStimmen": 141391,
       "rt": 78,
-      "wertungStand": "2026-12-27T08:49:16.217Z",
+      "wertungStand": "2026-12-28T09:48:10.931Z",
       "hinweise": []
     },
     {
@@ -674,7 +674,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -685,14 +685,14 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -705,42 +705,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -748,9 +748,9 @@
       "imdbId": "tt0264235",
       "tvdbId": 76203,
       "imdb": 8.8,
-      "imdbStimmen": 170753,
+      "imdbStimmen": 170779,
       "rt": 92,
-      "wertungStand": "2026-12-27T08:49:17.664Z",
+      "wertungStand": "2026-12-28T09:48:12.377Z",
       "hinweise": []
     },
     {
@@ -775,7 +775,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -784,42 +784,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -827,9 +827,9 @@
       "imdbId": "tt4288182",
       "tvdbId": 313999,
       "imdb": 8.6,
-      "imdbStimmen": 101275,
+      "imdbStimmen": 101300,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:49:19.091Z",
+      "wertungStand": "2026-12-28T09:48:13.827Z",
       "hinweise": []
     },
     {
@@ -854,21 +854,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 2250,
           "dienst": "flimmerkistetv",
           "name": "FlimmerkisteTV",
-          "logo": "/iOpRuhzi1exWyWaYDBn8WagEvsz.png",
+          "logo": "/7CGkpgi7XkgfDShqViCnOGoxiKc.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -881,42 +881,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -924,9 +924,9 @@
       "imdbId": "tt0386676",
       "tvdbId": 73244,
       "imdb": 9,
-      "imdbStimmen": 863653,
+      "imdbStimmen": 863806,
       "rt": 81,
-      "wertungStand": "2026-12-27T08:49:20.539Z",
+      "wertungStand": "2026-12-28T09:48:15.237Z",
       "hinweise": []
     },
     {
@@ -951,14 +951,14 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -967,9 +967,9 @@
       "imdbId": "tt0367279",
       "tvdbId": 72173,
       "imdb": 8.6,
-      "imdbStimmen": 349011,
+      "imdbStimmen": 349041,
       "rt": 75,
-      "wertungStand": "2026-12-27T08:49:21.976Z",
+      "wertungStand": "2026-12-28T09:48:16.657Z",
       "hinweise": []
     },
     {
@@ -994,7 +994,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1007,42 +1007,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1050,9 +1050,9 @@
       "imdbId": "tt1723816",
       "tvdbId": 220411,
       "imdb": 7.4,
-      "imdbStimmen": 85134,
+      "imdbStimmen": 85141,
       "rt": 89,
-      "wertungStand": "2026-12-27T08:49:23.447Z",
+      "wertungStand": "2026-12-28T09:48:18.090Z",
       "hinweise": []
     },
     {
@@ -1078,28 +1078,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -1107,9 +1107,9 @@
       "imdbId": "tt0758745",
       "tvdbId": 79337,
       "imdb": 8.7,
-      "imdbStimmen": 81600,
+      "imdbStimmen": 81612,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:49:24.882Z",
+      "wertungStand": "2026-12-28T09:48:19.570Z",
       "hinweise": []
     },
     {
@@ -1134,14 +1134,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1154,42 +1154,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1197,9 +1197,9 @@
       "imdbId": "tt0248654",
       "tvdbId": 75450,
       "imdb": 8.7,
-      "imdbStimmen": 172725,
+      "imdbStimmen": 172750,
       "rt": 81,
-      "wertungStand": "2026-12-27T08:49:26.330Z",
+      "wertungStand": "2026-12-28T09:48:21.013Z",
       "hinweise": []
     },
     {
@@ -1224,7 +1224,7 @@
           "id": 285,
           "dienst": "bbcplayer",
           "name": "BBC Player",
-          "logo": "/ozvOiPMMjhOMXpcUYMDK5ut6puz.png",
+          "logo": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1237,14 +1237,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -1252,9 +1252,9 @@
       "imdbId": "tt0290978",
       "tvdbId": 78107,
       "imdb": 8.5,
-      "imdbStimmen": 135057,
+      "imdbStimmen": 135065,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:49:27.775Z",
+      "wertungStand": "2026-12-28T09:48:22.440Z",
       "hinweise": []
     },
     {
@@ -1279,7 +1279,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -1288,42 +1288,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1331,9 +1331,9 @@
       "imdbId": "tt2149175",
       "tvdbId": 261690,
       "imdb": 8.4,
-      "imdbStimmen": 129041,
+      "imdbStimmen": 129067,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:49:29.204Z",
+      "wertungStand": "2026-12-28T09:48:23.865Z",
       "hinweise": []
     },
     {
@@ -1358,7 +1358,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1371,42 +1371,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1414,9 +1414,9 @@
       "imdbId": "tt11204260",
       "tvdbId": 371798,
       "imdb": 8,
-      "imdbStimmen": 29126,
+      "imdbStimmen": 29129,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:49:30.657Z",
+      "wertungStand": "2026-12-28T09:48:25.295Z",
       "hinweise": []
     },
     {
@@ -1441,14 +1441,14 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1459,7 +1459,7 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         }
       ],
@@ -1468,35 +1468,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1504,9 +1504,9 @@
       "imdbId": "tt7366338",
       "tvdbId": 360893,
       "imdb": 9.3,
-      "imdbStimmen": 1082720,
+      "imdbStimmen": 1082949,
       "rt": 95,
-      "wertungStand": "2026-12-27T08:49:32.089Z",
+      "wertungStand": "2026-12-28T09:48:26.735Z",
       "hinweise": []
     },
     {
@@ -1531,7 +1531,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -1540,9 +1540,9 @@
       "imdbId": "tt4786824",
       "tvdbId": 305574,
       "imdb": 8.6,
-      "imdbStimmen": 287741,
+      "imdbStimmen": 287782,
       "rt": 81,
-      "wertungStand": "2026-12-27T08:49:33.510Z",
+      "wertungStand": "2026-12-28T09:48:28.180Z",
       "hinweise": []
     },
     {
@@ -1567,7 +1567,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1578,7 +1578,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1591,42 +1591,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1634,9 +1634,9 @@
       "imdbId": "tt13406094",
       "tvdbId": 390430,
       "imdb": 8,
-      "imdbStimmen": 340815,
+      "imdbStimmen": 340891,
       "rt": 90,
-      "wertungStand": "2026-12-27T08:49:34.941Z",
+      "wertungStand": "2026-12-28T09:48:29.621Z",
       "hinweise": []
     },
     {
@@ -1661,14 +1661,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -1677,21 +1677,21 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1699,9 +1699,9 @@
       "imdbId": "tt0411008",
       "tvdbId": 73739,
       "imdb": 8.3,
-      "imdbStimmen": 688450,
+      "imdbStimmen": 688542,
       "rt": 86,
-      "wertungStand": "2026-12-27T08:49:36.373Z",
+      "wertungStand": "2026-12-28T09:48:31.029Z",
       "hinweise": []
     },
     {
@@ -1726,7 +1726,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1739,28 +1739,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -1768,9 +1768,9 @@
       "imdbId": "tt0434672",
       "tvdbId": 75383,
       "imdb": 7.9,
-      "imdbStimmen": 11674,
+      "imdbStimmen": 11678,
       "rt": 82,
-      "wertungStand": "2026-12-27T08:49:37.832Z",
+      "wertungStand": "2026-12-28T09:48:32.467Z",
       "hinweise": []
     },
     {
@@ -1795,7 +1795,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -1809,7 +1809,7 @@
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -1817,9 +1817,9 @@
       "imdbId": "tt0348914",
       "tvdbId": 72023,
       "imdb": 8.6,
-      "imdbStimmen": 131602,
+      "imdbStimmen": 131617,
       "rt": 92,
-      "wertungStand": "2026-12-27T08:49:39.260Z",
+      "wertungStand": "2026-12-28T09:48:33.895Z",
       "hinweise": []
     },
     {
@@ -1844,7 +1844,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -1857,9 +1857,9 @@
       "imdbId": "tt2699128",
       "tvdbId": 269689,
       "imdb": 8.3,
-      "imdbStimmen": 137093,
+      "imdbStimmen": 137125,
       "rt": 91,
-      "wertungStand": "2026-12-27T08:49:40.693Z",
+      "wertungStand": "2026-12-28T09:48:35.328Z",
       "hinweise": []
     },
     {
@@ -1884,7 +1884,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -1893,9 +1893,9 @@
       "imdbId": "tt2085059",
       "tvdbId": 253463,
       "imdb": 8.7,
-      "imdbStimmen": 757489,
+      "imdbStimmen": 757610,
       "rt": 83,
-      "wertungStand": "2026-12-27T08:49:42.120Z",
+      "wertungStand": "2026-12-28T09:48:36.765Z",
       "hinweise": []
     },
     {
@@ -1920,7 +1920,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -1929,35 +1929,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -1965,9 +1965,9 @@
       "imdbId": "tt3032476",
       "tvdbId": 273181,
       "imdb": 9,
-      "imdbStimmen": 884600,
+      "imdbStimmen": 884873,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:49:43.556Z",
+      "wertungStand": "2026-12-28T09:48:38.189Z",
       "hinweise": []
     },
     {
@@ -1992,14 +1992,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2012,42 +2012,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -2055,9 +2055,9 @@
       "imdbId": "tt0185906",
       "tvdbId": 74205,
       "imdb": 9.4,
-      "imdbStimmen": 616820,
+      "imdbStimmen": 616961,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:49:44.986Z",
+      "wertungStand": "2026-12-28T09:48:39.766Z",
       "hinweise": []
     },
     {
@@ -2082,14 +2082,14 @@
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "kostenlos mit Werbung"
         },
         {
           "id": 300,
           "dienst": "plutotv",
           "name": "Pluto TV",
-          "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -2098,7 +2098,7 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         }
       ],
@@ -2106,9 +2106,9 @@
       "imdbId": "tt1981558",
       "tvdbId": 255325,
       "imdb": 8.3,
-      "imdbStimmen": 30352,
+      "imdbStimmen": 30356,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:49:46.428Z",
+      "wertungStand": "2026-12-28T09:48:41.215Z",
       "hinweise": []
     },
     {
@@ -2133,7 +2133,7 @@
           "id": 350,
           "dienst": "appletv",
           "name": "Apple TV",
-          "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2146,9 +2146,9 @@
       "imdbId": "tt11280740",
       "tvdbId": 371980,
       "imdb": 8.6,
-      "imdbStimmen": 420026,
+      "imdbStimmen": 420178,
       "rt": 95,
-      "wertungStand": "2026-12-27T08:49:47.887Z",
+      "wertungStand": "2026-12-28T09:48:42.628Z",
       "hinweise": []
     },
     {
@@ -2174,9 +2174,9 @@
       "imdbId": "tt0239195",
       "tvdbId": 76733,
       "imdb": 7.6,
-      "imdbStimmen": 30744,
+      "imdbStimmen": 30748,
       "rt": null,
-      "wertungStand": "2026-12-27T08:49:49.311Z",
+      "wertungStand": "2026-12-28T09:49:07.272Z",
       "hinweise": []
     },
     {
@@ -2201,7 +2201,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -2210,9 +2210,9 @@
       "imdbId": "tt9253284",
       "tvdbId": 393189,
       "imdb": 8.6,
-      "imdbStimmen": 293130,
+      "imdbStimmen": 293222,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:49:50.743Z",
+      "wertungStand": "2026-12-28T09:49:45.145Z",
       "hinweise": []
     },
     {
@@ -2237,7 +2237,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2250,42 +2250,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -2293,9 +2293,9 @@
       "imdbId": "tt1509004",
       "tvdbId": 197101,
       "imdb": 7.5,
-      "imdbStimmen": 11804,
+      "imdbStimmen": 11807,
       "rt": 87,
-      "wertungStand": "2026-12-27T08:49:52.191Z",
+      "wertungStand": "2026-12-28T09:49:47.570Z",
       "hinweise": []
     },
     {
@@ -2320,7 +2320,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -2329,28 +2329,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -2358,9 +2358,9 @@
       "imdbId": "tt3526078",
       "tvdbId": 287247,
       "imdb": 8.5,
-      "imdbStimmen": 179887,
+      "imdbStimmen": 179921,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:49:53.674Z",
+      "wertungStand": "2026-12-28T09:49:49.135Z",
       "hinweise": []
     },
     {
@@ -2385,7 +2385,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2396,7 +2396,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2409,42 +2409,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -2452,9 +2452,9 @@
       "imdbId": "tt2356777",
       "tvdbId": 270633,
       "imdb": 8.8,
-      "imdbStimmen": 782634,
+      "imdbStimmen": 782754,
       "rt": null,
-      "wertungStand": "2026-12-27T08:49:55.235Z",
+      "wertungStand": "2026-12-28T09:49:50.742Z",
       "hinweise": []
     },
     {
@@ -2479,7 +2479,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2492,9 +2492,9 @@
       "imdbId": "tt31938062",
       "tvdbId": 448176,
       "imdb": 8.9,
-      "imdbStimmen": 183730,
+      "imdbStimmen": 183917,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:49:56.663Z",
+      "wertungStand": "2026-12-28T09:49:52.196Z",
       "hinweise": []
     },
     {
@@ -2519,7 +2519,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -2533,35 +2533,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -2569,9 +2569,9 @@
       "imdbId": "tt0407362",
       "tvdbId": 73545,
       "imdb": 8.7,
-      "imdbStimmen": 189949,
+      "imdbStimmen": 189972,
       "rt": null,
-      "wertungStand": "2026-12-27T08:49:58.082Z",
+      "wertungStand": "2026-12-28T09:49:53.665Z",
       "hinweise": []
     },
     {
@@ -2596,14 +2596,14 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -2612,42 +2612,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -2655,9 +2655,9 @@
       "imdbId": "tt1796960",
       "tvdbId": 247897,
       "imdb": 8.3,
-      "imdbStimmen": 391478,
+      "imdbStimmen": 391522,
       "rt": 85,
-      "wertungStand": "2026-12-27T08:49:59.520Z",
+      "wertungStand": "2026-12-28T09:49:55.117Z",
       "hinweise": []
     },
     {
@@ -2682,7 +2682,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2695,42 +2695,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -2738,9 +2738,9 @@
       "imdbId": "tt7049682",
       "tvdbId": 360733,
       "imdb": 8.1,
-      "imdbStimmen": 150052,
+      "imdbStimmen": 150083,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:50:00.961Z",
+      "wertungStand": "2026-12-28T09:49:56.537Z",
       "hinweise": []
     },
     {
@@ -2765,7 +2765,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -2774,9 +2774,9 @@
       "imdbId": "tt31806037",
       "tvdbId": 452467,
       "imdb": 8.1,
-      "imdbStimmen": 324247,
+      "imdbStimmen": 324345,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:02.403Z",
+      "wertungStand": "2026-12-28T09:49:57.986Z",
       "hinweise": []
     },
     {
@@ -2802,9 +2802,9 @@
       "imdbId": "tt1492966",
       "tvdbId": 155201,
       "imdb": 8.5,
-      "imdbStimmen": 86032,
+      "imdbStimmen": 86038,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:03.853Z",
+      "wertungStand": "2026-12-28T09:49:59.439Z",
       "hinweise": []
     },
     {
@@ -2829,7 +2829,7 @@
           "id": 2750,
           "dienst": "rtlplus",
           "name": "RTL+",
-          "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png",
+          "logo": "/Ao6DnWKx1hCS2LWTMEerpNDXU5d.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2840,7 +2840,7 @@
           "id": 2251,
           "dienst": "founderzone",
           "name": "Founderzone",
-          "logo": "/1gZabxYjEAtTetezvvEHMaBg8qA.png",
+          "logo": "/2Clyylu4vP9fwrneO3bGpOreKfD.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -2853,28 +2853,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -2882,9 +2882,9 @@
       "imdbId": "tt11815682",
       "tvdbId": 401582,
       "imdb": 8.3,
-      "imdbStimmen": 72688,
+      "imdbStimmen": 72715,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:50:05.287Z",
+      "wertungStand": "2026-12-28T09:50:00.892Z",
       "hinweise": []
     },
     {
@@ -2909,21 +2909,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "kostenlos mit Werbung"
         },
         {
           "id": 1898,
           "dienst": "amazonmxplayer",
           "name": "Amazon MX Player",
-          "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -2932,7 +2932,7 @@
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -2940,9 +2940,9 @@
       "imdbId": "tt2442560",
       "tvdbId": 270915,
       "imdb": 8.7,
-      "imdbStimmen": 803049,
+      "imdbStimmen": 803178,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:06.725Z",
+      "wertungStand": "2026-12-28T09:50:02.332Z",
       "hinweise": []
     },
     {
@@ -2967,7 +2967,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -2976,9 +2976,9 @@
       "imdbId": "tt3398228",
       "tvdbId": 282254,
       "imdb": 8.8,
-      "imdbStimmen": 242898,
+      "imdbStimmen": 242945,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:08.166Z",
+      "wertungStand": "2026-12-28T09:50:03.771Z",
       "hinweise": []
     },
     {
@@ -3003,7 +3003,7 @@
           "id": 285,
           "dienst": "bbcplayer",
           "name": "BBC Player",
-          "logo": "/ozvOiPMMjhOMXpcUYMDK5ut6puz.png",
+          "logo": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3014,7 +3014,7 @@
           "id": 234,
           "dienst": "arte",
           "name": "Arte",
-          "logo": "/ieo2l4zOaljYqJNGxWY8jWryld5.png",
+          "logo": "/1LYfOdkX4bdhvjFwDtvYjseCiex.png",
           "art": "kostenlos"
         }
       ],
@@ -3023,14 +3023,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -3038,9 +3038,9 @@
       "imdbId": "tt3428912",
       "tvdbId": 280537,
       "imdb": 8.5,
-      "imdbStimmen": 76165,
+      "imdbStimmen": 76187,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:50:09.607Z",
+      "wertungStand": "2026-12-28T09:50:05.192Z",
       "hinweise": []
     },
     {
@@ -3066,14 +3066,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -3081,9 +3081,9 @@
       "imdbId": "tt2578560",
       "tvdbId": 275557,
       "imdb": 8.4,
-      "imdbStimmen": 39428,
+      "imdbStimmen": 39433,
       "rt": 99,
-      "wertungStand": "2026-12-27T08:50:11.062Z",
+      "wertungStand": "2026-12-28T09:50:06.680Z",
       "hinweise": []
     },
     {
@@ -3108,7 +3108,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -3120,7 +3120,7 @@
           "id": 11,
           "dienst": "mubi",
           "name": "MUBI",
-          "logo": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "logo": "/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3131,7 +3131,7 @@
           "id": 234,
           "dienst": "arte",
           "name": "Arte",
-          "logo": "/ieo2l4zOaljYqJNGxWY8jWryld5.png",
+          "logo": "/1LYfOdkX4bdhvjFwDtvYjseCiex.png",
           "art": "kostenlos"
         }
       ],
@@ -3140,7 +3140,7 @@
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -3148,9 +3148,9 @@
       "imdbId": "tt0098936",
       "tvdbId": 70533,
       "imdb": 8.7,
-      "imdbStimmen": 254410,
+      "imdbStimmen": 254455,
       "rt": 77,
-      "wertungStand": "2026-12-27T08:50:12.734Z",
+      "wertungStand": "2026-12-28T09:50:08.377Z",
       "hinweise": []
     },
     {
@@ -3175,7 +3175,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -3184,35 +3184,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -3220,9 +3220,9 @@
       "imdbId": "tt1856010",
       "tvdbId": 262980,
       "imdb": 8.6,
-      "imdbStimmen": 566501,
+      "imdbStimmen": 566554,
       "rt": 77,
-      "wertungStand": "2026-12-27T08:50:14.167Z",
+      "wertungStand": "2026-12-28T09:50:09.820Z",
       "hinweise": []
     },
     {
@@ -3247,7 +3247,7 @@
           "id": 2750,
           "dienst": "rtlplus",
           "name": "RTL+",
-          "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png",
+          "logo": "/Ao6DnWKx1hCS2LWTMEerpNDXU5d.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3258,7 +3258,7 @@
           "id": 2412,
           "dienst": "magentatvplus",
           "name": "Magenta TV+",
-          "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png",
+          "logo": "/coFV4iRIPyYGv8fnT7dzFUh9yHi.png",
           "art": "Abo"
         }
       ],
@@ -3267,14 +3267,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -3282,9 +3282,9 @@
       "imdbId": "tt9059760",
       "tvdbId": 371806,
       "imdb": 8.4,
-      "imdbStimmen": 121628,
+      "imdbStimmen": 121659,
       "rt": 91,
-      "wertungStand": "2026-12-27T08:50:15.608Z",
+      "wertungStand": "2026-12-28T09:50:11.277Z",
       "hinweise": []
     },
     {
@@ -3310,42 +3310,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -3353,9 +3353,9 @@
       "imdbId": "tt1266020",
       "tvdbId": 84912,
       "imdb": 8.6,
-      "imdbStimmen": 322589,
+      "imdbStimmen": 322627,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:17.052Z",
+      "wertungStand": "2026-12-28T09:50:12.714Z",
       "hinweise": []
     },
     {
@@ -3381,42 +3381,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -3424,9 +3424,9 @@
       "imdbId": "tt4955642",
       "tvdbId": 311711,
       "imdb": 8.2,
-      "imdbStimmen": 228505,
+      "imdbStimmen": 228528,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:18.470Z",
+      "wertungStand": "2026-12-28T09:50:14.145Z",
       "hinweise": []
     },
     {
@@ -3451,21 +3451,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -3474,42 +3474,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -3517,9 +3517,9 @@
       "imdbId": "tt1606375",
       "tvdbId": 193131,
       "imdb": 8.7,
-      "imdbStimmen": 251471,
+      "imdbStimmen": 251499,
       "rt": 92,
-      "wertungStand": "2026-12-27T08:50:19.900Z",
+      "wertungStand": "2026-12-28T09:50:15.578Z",
       "hinweise": []
     },
     {
@@ -3544,7 +3544,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -3553,9 +3553,9 @@
       "imdbId": "tt4574334",
       "tvdbId": 305288,
       "imdb": 8.6,
-      "imdbStimmen": 1764957,
+      "imdbStimmen": 1765424,
       "rt": 90,
-      "wertungStand": "2026-12-27T08:50:21.329Z",
+      "wertungStand": "2026-12-28T09:50:16.999Z",
       "hinweise": []
     },
     {
@@ -3580,7 +3580,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -3594,9 +3594,9 @@
       "imdbId": "tt4063800",
       "tvdbId": 294564,
       "imdb": 8.7,
-      "imdbStimmen": 20487,
+      "imdbStimmen": 20499,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:22.825Z",
+      "wertungStand": "2026-12-28T09:50:18.439Z",
       "hinweise": []
     },
     {
@@ -3621,7 +3621,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3634,42 +3634,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -3677,9 +3677,9 @@
       "imdbId": "tt5024912",
       "tvdbId": 314986,
       "imdb": 8.1,
-      "imdbStimmen": 25391,
+      "imdbStimmen": 25394,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:24.286Z",
+      "wertungStand": "2026-12-28T09:50:19.881Z",
       "hinweise": []
     },
     {
@@ -3704,7 +3704,7 @@
           "id": 300,
           "dienst": "plutotv",
           "name": "Pluto TV",
-          "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -3713,9 +3713,9 @@
       "imdbId": "tt2297757",
       "tvdbId": 267002,
       "imdb": 8.9,
-      "imdbStimmen": 53736,
+      "imdbStimmen": 53757,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:25.717Z",
+      "wertungStand": "2026-12-28T09:50:21.351Z",
       "hinweise": []
     },
     {
@@ -3740,7 +3740,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -3749,9 +3749,9 @@
       "imdbId": "tt10050772",
       "tvdbId": 362753,
       "imdb": 8.1,
-      "imdbStimmen": 27895,
+      "imdbStimmen": 27896,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:27.154Z",
+      "wertungStand": "2026-12-28T09:50:22.791Z",
       "hinweise": []
     },
     {
@@ -3777,7 +3777,7 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         }
       ],
@@ -3785,9 +3785,9 @@
       "imdbId": "tt0353049",
       "tvdbId": 71862,
       "imdb": 8.8,
-      "imdbStimmen": 80150,
+      "imdbStimmen": 80153,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:50:28.598Z",
+      "wertungStand": "2026-12-28T09:50:24.229Z",
       "hinweise": []
     },
     {
@@ -3815,7 +3815,7 @@
       "imdb": 8.1,
       "imdbStimmen": 17113,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:30.039Z",
+      "wertungStand": "2026-12-28T09:50:25.658Z",
       "hinweise": []
     },
     {
@@ -3841,9 +3841,9 @@
       "imdbId": "tt0387764",
       "tvdbId": 71656,
       "imdb": 8.7,
-      "imdbStimmen": 75482,
+      "imdbStimmen": 75487,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:50:31.474Z",
+      "wertungStand": "2026-12-28T09:50:27.101Z",
       "hinweise": []
     },
     {
@@ -3868,14 +3868,14 @@
           "id": 546,
           "dienst": "wowpresentsplus",
           "name": "WOW Presents Plus",
-          "logo": "/8pME6TzkiDzMnKZioeoqqvfaNya.png",
+          "logo": "/5gX7pcpzmDUKrBOBdQcDwY6BmHJ.png",
           "art": "Abo"
         },
         {
           "id": 607,
           "dienst": "outtv",
           "name": "OUTtv",
-          "logo": "/x6kyGhdmBrAqE4uRc7XpxCj3hZu.png",
+          "logo": "/riZsVh5Y8ulC682ENds6LDbJ1ty.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3890,7 +3890,7 @@
       "imdb": 8.5,
       "imdbStimmen": 26159,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:32.923Z",
+      "wertungStand": "2026-12-28T09:50:28.551Z",
       "hinweise": []
     },
     {
@@ -3915,7 +3915,7 @@
           "id": 350,
           "dienst": "appletv",
           "name": "Apple TV",
-          "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3928,9 +3928,9 @@
       "imdbId": "tt5875444",
       "tvdbId": 372264,
       "imdb": 8.4,
-      "imdbStimmen": 176406,
+      "imdbStimmen": 176571,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:50:34.363Z",
+      "wertungStand": "2026-12-28T09:50:29.983Z",
       "hinweise": []
     },
     {
@@ -3955,7 +3955,7 @@
           "id": 285,
           "dienst": "bbcplayer",
           "name": "BBC Player",
-          "logo": "/ozvOiPMMjhOMXpcUYMDK5ut6puz.png",
+          "logo": "/w6aF2dlI8dHEnPDn2amIbYG9Jvf.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -3968,14 +3968,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -3983,9 +3983,9 @@
       "imdbId": "tt0459159",
       "tvdbId": 79843,
       "imdb": 8.7,
-      "imdbStimmen": 30039,
+      "imdbStimmen": 30041,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:35.809Z",
+      "wertungStand": "2026-12-28T09:50:31.435Z",
       "hinweise": []
     },
     {
@@ -4010,7 +4010,7 @@
           "id": 300,
           "dienst": "plutotv",
           "name": "Pluto TV",
-          "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png",
+          "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -4021,7 +4021,7 @@
       "imdb": 8.9,
       "imdbStimmen": 8294,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:37.258Z",
+      "wertungStand": "2026-12-28T09:50:32.851Z",
       "hinweise": []
     },
     {
@@ -4046,7 +4046,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4059,42 +4059,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -4102,9 +4102,9 @@
       "imdbId": "tt10155688",
       "tvdbId": 370112,
       "imdb": 8.4,
-      "imdbStimmen": 232075,
+      "imdbStimmen": 232130,
       "rt": 95,
-      "wertungStand": "2026-12-27T08:50:38.708Z",
+      "wertungStand": "2026-12-28T09:50:34.275Z",
       "hinweise": []
     },
     {
@@ -4129,7 +4129,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4140,7 +4140,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4153,9 +4153,9 @@
       "imdbId": "tt10802170",
       "tvdbId": 405593,
       "imdb": 8.5,
-      "imdbStimmen": 42476,
+      "imdbStimmen": 42514,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:50:40.152Z",
+      "wertungStand": "2026-12-28T09:50:35.716Z",
       "hinweise": []
     },
     {
@@ -4180,21 +4180,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo oder kostenlos mit Werbung"
         },
         {
           "id": 2141,
           "dienst": "mgmplus",
           "name": "MGM Plus",
-          "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png",
+          "logo": "/8QQtE9qpTIBxTYdvKRcwHOYfklo.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4205,7 +4205,7 @@
           "id": 1898,
           "dienst": "amazonmxplayer",
           "name": "Amazon MX Player",
-          "logo": "/46U3TOB3PhVDjA7qaFOuYSaGMiq.png",
+          "logo": "/uJkQsecNO1GuxGGpoDCX0TJNroq.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -4214,14 +4214,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -4229,9 +4229,9 @@
       "imdbId": "tt5834204",
       "tvdbId": 321239,
       "imdb": 8.3,
-      "imdbStimmen": 308577,
+      "imdbStimmen": 308632,
       "rt": 83,
-      "wertungStand": "2026-12-27T08:50:41.584Z",
+      "wertungStand": "2026-12-28T09:50:37.140Z",
       "hinweise": []
     },
     {
@@ -4256,7 +4256,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -4265,9 +4265,9 @@
       "imdbId": "tt5071412",
       "tvdbId": 329089,
       "imdb": 8.4,
-      "imdbStimmen": 404656,
+      "imdbStimmen": 404735,
       "rt": 82,
-      "wertungStand": "2026-12-27T08:50:43.043Z",
+      "wertungStand": "2026-12-28T09:50:38.604Z",
       "hinweise": []
     },
     {
@@ -4293,9 +4293,9 @@
       "imdbId": "tt0475900",
       "tvdbId": 79668,
       "imdb": 8.6,
-      "imdbStimmen": 9024,
+      "imdbStimmen": 9025,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:44.492Z",
+      "wertungStand": "2026-12-28T09:50:40.049Z",
       "hinweise": []
     },
     {
@@ -4320,7 +4320,7 @@
           "id": 2745,
           "dienst": "sonypicturescore",
           "name": "Sony Pictures Core",
-          "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png",
+          "logo": "/uLHUS2EcpRZnPt14xSb7PjIj7oN.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4333,21 +4333,21 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         }
       ],
@@ -4355,9 +4355,9 @@
       "imdbId": "tt0286486",
       "tvdbId": 78261,
       "imdb": 8.7,
-      "imdbStimmen": 99755,
+      "imdbStimmen": 99774,
       "rt": 90,
-      "wertungStand": "2026-12-27T08:50:45.944Z",
+      "wertungStand": "2026-12-28T09:50:41.531Z",
       "hinweise": []
     },
     {
@@ -4382,7 +4382,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -4391,9 +4391,9 @@
       "imdbId": "tt14403178",
       "tvdbId": 399838,
       "imdb": 8,
-      "imdbStimmen": 183735,
+      "imdbStimmen": 183774,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:47.480Z",
+      "wertungStand": "2026-12-28T09:50:43.063Z",
       "hinweise": []
     },
     {
@@ -4418,7 +4418,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -4427,9 +4427,9 @@
       "imdbId": "tt10919420",
       "tvdbId": 383275,
       "imdb": 7.9,
-      "imdbStimmen": 787188,
+      "imdbStimmen": 787335,
       "rt": 85,
-      "wertungStand": "2026-12-27T08:50:48.917Z",
+      "wertungStand": "2026-12-28T09:50:44.515Z",
       "hinweise": []
     },
     {
@@ -4454,7 +4454,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4465,7 +4465,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4478,35 +4478,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -4514,9 +4514,9 @@
       "imdbId": "tt5348176",
       "tvdbId": 333072,
       "imdb": 8.3,
-      "imdbStimmen": 148206,
+      "imdbStimmen": 148234,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:50:50.355Z",
+      "wertungStand": "2026-12-28T09:50:45.952Z",
       "hinweise": []
     },
     {
@@ -4541,7 +4541,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -4550,9 +4550,9 @@
       "imdbId": "tt14452776",
       "tvdbId": 403294,
       "imdb": 8.5,
-      "imdbStimmen": 332265,
+      "imdbStimmen": 332322,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:51.784Z",
+      "wertungStand": "2026-12-28T09:50:47.384Z",
       "hinweise": []
     },
     {
@@ -4577,7 +4577,7 @@
           "id": 350,
           "dienst": "appletv",
           "name": "Apple TV",
-          "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+          "logo": "/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4590,9 +4590,9 @@
       "imdbId": "tt10986410",
       "tvdbId": 383203,
       "imdb": 8.7,
-      "imdbStimmen": 484159,
+      "imdbStimmen": 484296,
       "rt": 90,
-      "wertungStand": "2026-12-27T08:50:53.203Z",
+      "wertungStand": "2026-12-28T09:50:48.793Z",
       "hinweise": []
     },
     {
@@ -4617,7 +4617,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4628,14 +4628,14 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4648,28 +4648,28 @@
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -4677,9 +4677,9 @@
       "imdbId": "tt12759100",
       "tvdbId": 385730,
       "imdb": 8.3,
-      "imdbStimmen": 19869,
+      "imdbStimmen": 19875,
       "rt": 100,
-      "wertungStand": "2026-12-27T08:50:54.654Z",
+      "wertungStand": "2026-12-28T09:50:50.241Z",
       "hinweise": []
     },
     {
@@ -4704,7 +4704,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -4713,42 +4713,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -4756,9 +4756,9 @@
       "imdbId": "tt1442437",
       "tvdbId": 95011,
       "imdb": 8.5,
-      "imdbStimmen": 553343,
+      "imdbStimmen": 553407,
       "rt": null,
-      "wertungStand": "2026-12-27T08:50:56.083Z",
+      "wertungStand": "2026-12-28T09:50:51.644Z",
       "hinweise": []
     },
     {
@@ -4783,14 +4783,14 @@
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "Abo"
         },
         {
           "id": 2265,
           "dienst": "prosiebenfun",
           "name": "ProSieben Fun",
-          "logo": "/krt5kSjG8y1xgZ1Usy9w8mUmaLq.png",
+          "logo": "/mYEMlURIRNNjx4hTaSMYgBXybbc.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4801,7 +4801,7 @@
           "id": 2293,
           "dienst": "sevenentertainment",
           "name": "Seven Entertainment",
-          "logo": "/iI1WY8inWiaUinlobTBnTKTcShC.png",
+          "logo": "/9fYugDKhCbgm9LM5VMkqcOCsOYx.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4814,9 +4814,9 @@
       "imdbId": "tt0472954",
       "tvdbId": 75805,
       "imdb": 8.8,
-      "imdbStimmen": 288402,
+      "imdbStimmen": 288431,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:50:57.516Z",
+      "wertungStand": "2026-12-28T09:50:53.078Z",
       "hinweise": []
     },
     {
@@ -4841,7 +4841,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -4853,7 +4853,7 @@
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -4862,14 +4862,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -4877,9 +4877,9 @@
       "imdbId": "tt1442462",
       "tvdbId": 95451,
       "imdb": 8.3,
-      "imdbStimmen": 90915,
+      "imdbStimmen": 90923,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:50:58.944Z",
+      "wertungStand": "2026-12-28T09:50:54.487Z",
       "hinweise": []
     },
     {
@@ -4904,7 +4904,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -4917,9 +4917,9 @@
       "imdbId": "tt10801534",
       "tvdbId": 388071,
       "imdb": 8.7,
-      "imdbStimmen": 17985,
+      "imdbStimmen": 17992,
       "rt": 100,
-      "wertungStand": "2026-12-27T08:51:00.388Z",
+      "wertungStand": "2026-12-28T09:50:55.909Z",
       "hinweise": []
     },
     {
@@ -4944,7 +4944,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -4953,9 +4953,9 @@
       "imdbId": "tt10048342",
       "tvdbId": 387115,
       "imdb": 8.5,
-      "imdbStimmen": 688268,
+      "imdbStimmen": 688420,
       "rt": 96,
-      "wertungStand": "2026-12-27T08:51:01.823Z",
+      "wertungStand": "2026-12-28T09:50:57.334Z",
       "hinweise": []
     },
     {
@@ -4981,28 +4981,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -5010,9 +5010,9 @@
       "imdbId": "tt4370596",
       "tvdbId": 313270,
       "imdb": 7.9,
-      "imdbStimmen": 20542,
+      "imdbStimmen": 20544,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:51:03.299Z",
+      "wertungStand": "2026-12-28T09:50:58.762Z",
       "hinweise": []
     },
     {
@@ -5037,14 +5037,14 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -5056,7 +5056,7 @@
           "id": 2745,
           "dienst": "sonypicturescore",
           "name": "Sony Pictures Core",
-          "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png",
+          "logo": "/uLHUS2EcpRZnPt14xSb7PjIj7oN.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5069,35 +5069,35 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -5105,9 +5105,9 @@
       "imdbId": "tt1489428",
       "tvdbId": 134241,
       "imdb": 8.6,
-      "imdbStimmen": 134092,
+      "imdbStimmen": 134113,
       "rt": 97,
-      "wertungStand": "2026-12-27T08:51:04.735Z",
+      "wertungStand": "2026-12-28T09:51:00.226Z",
       "hinweise": []
     },
     {
@@ -5132,7 +5132,7 @@
           "id": 524,
           "dienst": "discoveryplus",
           "name": "Discovery+",
-          "logo": "/8B7fVLDHbdZAv7JcZSTqFLVchUq.png",
+          "logo": "/g5LGVHqZBKlVuJ5lq43ddIZH3JV.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5145,14 +5145,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -5160,9 +5160,9 @@
       "imdbId": "tt0795176",
       "tvdbId": 79257,
       "imdb": 9.4,
-      "imdbStimmen": 238396,
+      "imdbStimmen": 238420,
       "rt": null,
-      "wertungStand": "2026-12-27T08:51:06.178Z",
+      "wertungStand": "2026-12-28T09:51:01.656Z",
       "hinweise": []
     },
     {
@@ -5190,7 +5190,7 @@
       "imdb": null,
       "imdbStimmen": null,
       "rt": 87,
-      "wertungStand": "2026-12-27T08:51:07.618Z",
+      "wertungStand": "2026-12-28T09:51:03.102Z",
       "hinweise": []
     },
     {
@@ -5215,7 +5215,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -5224,9 +5224,9 @@
       "imdbId": "tt2788316",
       "tvdbId": 392573,
       "imdb": 8.6,
-      "imdbStimmen": 257239,
+      "imdbStimmen": 257299,
       "rt": 99,
-      "wertungStand": "2026-12-27T08:51:09.045Z",
+      "wertungStand": "2026-12-28T09:51:04.549Z",
       "hinweise": []
     },
     {
@@ -5251,7 +5251,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -5260,9 +5260,9 @@
       "imdbId": "tt13623580",
       "tvdbId": 371884,
       "imdb": 8.3,
-      "imdbStimmen": 29143,
+      "imdbStimmen": 29147,
       "rt": 99,
-      "wertungStand": "2026-12-27T08:51:10.487Z",
+      "wertungStand": "2026-12-28T09:51:05.963Z",
       "hinweise": []
     },
     {
@@ -5287,7 +5287,7 @@
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -5299,7 +5299,7 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         }
       ],
@@ -5308,14 +5308,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -5323,9 +5323,9 @@
       "imdbId": "tt0773262",
       "tvdbId": 79349,
       "imdb": 8.6,
-      "imdbStimmen": 970621,
+      "imdbStimmen": 970909,
       "rt": 71,
-      "wertungStand": "2026-12-27T08:51:11.920Z",
+      "wertungStand": "2026-12-28T09:51:07.404Z",
       "hinweise": []
     },
     {
@@ -5350,7 +5350,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -5359,9 +5359,9 @@
       "imdbId": "tt13649112",
       "tvdbId": 417223,
       "imdb": 7.7,
-      "imdbStimmen": 199702,
+      "imdbStimmen": 199732,
       "rt": 99,
-      "wertungStand": "2026-12-27T08:51:13.353Z",
+      "wertungStand": "2026-12-28T09:51:08.810Z",
       "hinweise": []
     },
     {
@@ -5386,7 +5386,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5399,42 +5399,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -5442,9 +5442,9 @@
       "imdbId": "tt0866442",
       "tvdbId": 82467,
       "imdb": 8.2,
-      "imdbStimmen": 72018,
+      "imdbStimmen": 72029,
       "rt": 91,
-      "wertungStand": "2026-12-27T08:51:14.794Z",
+      "wertungStand": "2026-12-28T09:51:10.242Z",
       "hinweise": []
     },
     {
@@ -5470,9 +5470,9 @@
       "imdbId": "tt4374208",
       "tvdbId": 289771,
       "imdb": 8.2,
-      "imdbStimmen": 26606,
+      "imdbStimmen": 26610,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:51:16.228Z",
+      "wertungStand": "2026-12-28T09:51:11.715Z",
       "hinweise": []
     },
     {
@@ -5497,14 +5497,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5517,42 +5517,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -5560,9 +5560,9 @@
       "imdbId": "tt2401256",
       "tvdbId": 310516,
       "imdb": 8.4,
-      "imdbStimmen": 205004,
+      "imdbStimmen": 205054,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:51:17.734Z",
+      "wertungStand": "2026-12-28T09:51:13.156Z",
       "hinweise": []
     },
     {
@@ -5587,14 +5587,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -5608,28 +5608,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -5637,9 +5637,9 @@
       "imdbId": "tt10574236",
       "tvdbId": 366529,
       "imdb": 7.5,
-      "imdbStimmen": 45809,
+      "imdbStimmen": 45822,
       "rt": 98,
-      "wertungStand": "2026-12-27T08:51:19.167Z",
+      "wertungStand": "2026-12-28T09:51:14.580Z",
       "hinweise": []
     },
     {
@@ -5664,7 +5664,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -5673,9 +5673,9 @@
       "imdbId": "tt17491088",
       "tvdbId": 415239,
       "imdb": 8.1,
-      "imdbStimmen": 112163,
+      "imdbStimmen": 112227,
       "rt": 93,
-      "wertungStand": "2026-12-27T08:51:20.594Z",
+      "wertungStand": "2026-12-28T09:51:16.004Z",
       "hinweise": []
     },
     {
@@ -5700,21 +5700,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "kostenlos mit Werbung"
         }
       ],
@@ -5723,28 +5723,28 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         }
       ],
@@ -5752,9 +5752,9 @@
       "imdbId": "tt0412142",
       "tvdbId": 73255,
       "imdb": 8.7,
-      "imdbStimmen": 605853,
+      "imdbStimmen": 605918,
       "rt": 89,
-      "wertungStand": "2026-12-27T08:51:22.027Z",
+      "wertungStand": "2026-12-28T09:51:17.442Z",
       "hinweise": []
     },
     {
@@ -5780,14 +5780,14 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         }
       ],
@@ -5795,9 +5795,9 @@
       "imdbId": "tt2543312",
       "tvdbId": 271910,
       "imdb": 8.4,
-      "imdbStimmen": 39350,
+      "imdbStimmen": 39352,
       "rt": 90,
-      "wertungStand": "2026-12-27T08:51:23.448Z",
+      "wertungStand": "2026-12-28T09:51:18.857Z",
       "hinweise": []
     },
     {
@@ -5822,21 +5822,21 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "Abo"
         },
         {
           "id": 2265,
           "dienst": "prosiebenfun",
           "name": "ProSieben Fun",
-          "logo": "/krt5kSjG8y1xgZ1Usy9w8mUmaLq.png",
+          "logo": "/mYEMlURIRNNjx4hTaSMYgBXybbc.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5847,7 +5847,7 @@
           "id": 2293,
           "dienst": "sevenentertainment",
           "name": "Seven Entertainment",
-          "logo": "/iI1WY8inWiaUinlobTBnTKTcShC.png",
+          "logo": "/9fYugDKhCbgm9LM5VMkqcOCsOYx.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5858,7 +5858,7 @@
           "id": 2745,
           "dienst": "sonypicturescore",
           "name": "Sony Pictures Core",
-          "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png",
+          "logo": "/uLHUS2EcpRZnPt14xSb7PjIj7oN.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5871,21 +5871,21 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         }
       ],
@@ -5893,9 +5893,9 @@
       "imdbId": "tt1439629",
       "tvdbId": 94571,
       "imdb": 8.4,
-      "imdbStimmen": 317356,
+      "imdbStimmen": 317385,
       "rt": 88,
-      "wertungStand": "2026-12-27T08:51:24.877Z",
+      "wertungStand": "2026-12-28T09:51:20.292Z",
       "hinweise": []
     },
     {
@@ -5920,7 +5920,7 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         }
       ],
@@ -5929,9 +5929,9 @@
       "imdbId": "tt4635282",
       "tvdbId": 321060,
       "imdb": 7.8,
-      "imdbStimmen": 130355,
+      "imdbStimmen": 130369,
       "rt": 84,
-      "wertungStand": "2026-12-27T08:51:26.294Z",
+      "wertungStand": "2026-12-28T09:51:21.706Z",
       "hinweise": []
     },
     {
@@ -5956,35 +5956,35 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         },
         {
           "id": 304,
           "dienst": "joyn",
           "name": "Joyn",
-          "logo": "/fXtgvU410LTT6NjQ4ERdUzoUHQC.png",
+          "logo": "/ydPEWxS42scwgtCRuvB6ucRTqn.png",
           "art": "kostenlos mit Werbung"
         },
         {
           "id": 2750,
           "dienst": "rtlplus",
           "name": "RTL+",
-          "logo": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png",
+          "logo": "/Ao6DnWKx1hCS2LWTMEerpNDXU5d.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -5995,7 +5995,7 @@
           "id": 1899,
           "dienst": "hbomax",
           "name": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -6008,42 +6008,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -6051,9 +6051,9 @@
       "imdbId": "tt0238784",
       "tvdbId": 76568,
       "imdb": 8.2,
-      "imdbStimmen": 180955,
+      "imdbStimmen": 180992,
       "rt": null,
-      "wertungStand": "2026-12-27T08:51:27.729Z",
+      "wertungStand": "2026-12-28T09:51:23.116Z",
       "hinweise": []
     },
     {
@@ -6078,14 +6078,14 @@
           "id": 9,
           "dienst": "amazonprimevideo",
           "name": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "art": "Abo"
         },
         {
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -6094,42 +6094,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -6137,9 +6137,9 @@
       "imdbId": "tt1837576",
       "tvdbId": 248841,
       "imdb": 7.7,
-      "imdbStimmen": 85788,
+      "imdbStimmen": 85795,
       "rt": 94,
-      "wertungStand": "2026-12-27T08:51:29.173Z",
+      "wertungStand": "2026-12-28T09:51:24.548Z",
       "hinweise": []
     }
   ],
@@ -6165,14 +6165,14 @@
           "id": 8,
           "dienst": "netflix",
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "art": "Abo"
         },
         {
           "id": 531,
           "dienst": "paramountplus",
           "name": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel",
@@ -6184,7 +6184,7 @@
           "id": 30,
           "dienst": "wow",
           "name": "WOW",
-          "logo": "/2o26YwA7tXQ7I6CSrMvO9Rj4oNi.png",
+          "logo": "/4HDR1LUiQHFzpuuDFMrnYNiWlC3.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -6195,14 +6195,14 @@
           "id": 29,
           "dienst": "skygo",
           "name": "Sky Go",
-          "logo": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+          "logo": "/7L69AJEV6705lUXM3ZtJdkTlo3N.png",
           "art": "Abo"
         },
         {
           "id": 2134,
           "dienst": "axnblack",
           "name": "AXN Black",
-          "logo": "/nor5QyGmfv9AtJI2qPhOVdBa3hA.png",
+          "logo": "/kzCPirrhxeNswDs4NzD5FTTQoKY.png",
           "art": "Abo",
           "kanaele": [
             "Amazon Channel"
@@ -6213,7 +6213,7 @@
           "id": 2412,
           "dienst": "magentatvplus",
           "name": "Magenta TV+",
-          "logo": "/2HcyGXRwSTh3DkgDwaF59AzACHu.png",
+          "logo": "/coFV4iRIPyYGv8fnT7dzFUh9yHi.png",
           "art": "Abo"
         }
       ],
@@ -6222,21 +6222,21 @@
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -6244,9 +6244,9 @@
       "imdbId": "tt4236770",
       "tvdbId": 341164,
       "imdb": 8.6,
-      "imdbStimmen": 328087,
+      "imdbStimmen": 328163,
       "rt": 83,
-      "wertungStand": "2026-12-27T08:51:30.601Z",
+      "wertungStand": "2026-12-28T09:51:25.979Z",
       "hinweise": [],
       "tvmaze": 27848,
       "hinzugefuegt": "2026-10-26"
@@ -6356,7 +6356,7 @@
           "id": 337,
           "dienst": "disneyplus",
           "name": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "art": "Abo"
         }
       ],
@@ -6365,42 +6365,42 @@
           "id": 2,
           "dienst": "appletvstore",
           "name": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "art": "Kaufen"
         },
         {
           "id": 10,
           "dienst": "amazonvideo",
           "name": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "art": "Kaufen"
         },
         {
           "id": 178,
           "dienst": "magentatv",
           "name": "MagentaTV",
-          "logo": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+          "logo": "/nq4hlA7UaDkZNDR9GE2piRYYULn.png",
           "art": "Kaufen"
         },
         {
           "id": 20,
           "dienst": "maxdomestore",
           "name": "maxdome Store",
-          "logo": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+          "logo": "/dSn3bcjWtChxTRzyZCgzJlScmLt.png",
           "art": "Kaufen"
         },
         {
           "id": 1993,
           "dienst": "videoload",
           "name": "Videoload",
-          "logo": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+          "logo": "/p2iq3XEVLWgJYsyJDPzvharCAKn.png",
           "art": "Kaufen"
         },
         {
           "id": 2209,
           "dienst": "freenetmeinvod",
           "name": "Freenet meinVOD",
-          "logo": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+          "logo": "/jcH5DbyY5q0fxgc445sns9U6c13.png",
           "art": "Kaufen"
         }
       ],
@@ -6408,9 +6408,9 @@
       "imdbId": "tt1124373",
       "tvdbId": 82696,
       "imdb": 8.5,
-      "imdbStimmen": 363775,
+      "imdbStimmen": 363829,
       "rt": 87,
-      "wertungStand": "2026-12-27T08:51:32.033Z",
+      "wertungStand": "2026-12-28T09:51:27.415Z",
       "hinweise": [],
       "tvmaze": 76,
       "hinzugefuegt": "2026-10-23"
